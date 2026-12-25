@@ -105,11 +105,14 @@ What the upload in Studio trips over (checked in Studio on 25 December 2026):
 |---|---|
 | Rigid accessory | The attachment in the `Handle` gets a position and no rotation, or the piece lies on its side |
 | Layered clothing | `WrapLayer.AutoSkin` to `EnabledPreserve` or `EnabledOverride`, `Massless` false. Studio stretches it over the body only after some seconds; until then it hides inside |
-| Body | Hair goes along in the same upload when the accessory is named exactly `HairAccessory`. Arm and hand cages must not cut through themselves (limit 20 %). Faces wound inwards are holes in Studio: render proofs with back faces hidden |
+| Body | **No clothing and no accessories on a body**, also not painted on: Marketplace policy. A human-like body needs an opaque modesty layer; one that looks like a child needs it over chest, stomach and hips. Hair goes along in the same upload when the accessory is named exactly `HairAccessory`. Arm and hand cages must not cut through themselves (limit 20 %). Faces wound inwards are holes in Studio: render proofs with back faces hidden |
+| Shoes | Two accessories named `LeftShoeAccessory` and `RightShoeAccessory`, grouped as one Model. The figure is not lifted: `HipHeight` stays, and whatever lies below the bare sole (heel, blade, platform) sinks into the floor. Build the shoe upwards from the level of the bare sole |
 | Emote | The `CurveAnimation` needs exactly one `AnimationRigData`. No script method fills it: clone the one from a Roblox R15 animation (`AnimationClipProvider:GetAnimationClipAsync("rbxassetid://507771019")`). First save the animation, then an `Animation` object with its id as Avatar Item, Emote. It cannot be changed afterwards |
 | Face makeup | Try the plain default head, not only Roblox's realistic one: its cage slopes at the mouth and bends straight lines. Just below the eyes it is almost level |
 | Background | 2560 x 1440 without alpha, uploaded on the website. The middle is hidden by the avatar |
 
 - The upload window has "Data sharing" switched on every time. Off means that Roblox does not train AI with the piece.
 - The upload window may refuse a description in another language than English. Nothing is charged then.
+- Do not write that earnings go to a good cause. The Community Standards ("Soliciting Donations") forbid telling users
+  that a share of the sales goes to one.
 - Dances: steps of a folk dance may be free, the arrangement of a known choreographer may not be. Make your own order.
