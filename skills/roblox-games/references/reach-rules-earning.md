@@ -87,12 +87,29 @@ does not count against the game on Home.
 
 - Selling needs a verified government ID and an active Plus or Premium 1000 membership, as long as items are
   on sale.
-- Upload 80 Robux each, not returned. The publishing advance comes back out of Roblox's share:
-  classic clothes 10, most accessories 1,000, head 1,500, a full body 2,500. See the pricing calculator in the
-  Creator Hub before every upload.
+- Upload 80 Robux each, 200 for a background, not returned. The publishing advance comes back out of Roblox's
+  share: classic clothes 10, sweater 600, most accessories and makeup 1,000, emote 1,500, background 2,000, a full
+  body 2,500. Seen on 25 December 2026; look at the pricing calculator in the Creator Hub before every upload.
 - The maker gets 30 % at the price floor, 50 % at twice the floor, 70 % from six times the floor. Inside a
   game the
   maker gets 30 % and the owner of the game 40 %.
 - Classic shirts and trousers are 585 x 559 images. Look at them on a slim and on a blocky body before paying.
 - Rigid accessories: one closed mesh, one texture, the size limits of every body scale it should fit.
+- "Validation Succeeded" says nothing about looks. Put every piece on a blocky and a slim body, in motion, and look
+  before you pay.
 - Own designs only. No logos, no characters or people that belong to others.
+
+What the upload in Studio trips over (checked in Studio on 25 December 2026):
+
+| Piece | Do this |
+|---|---|
+| Rigid accessory | The attachment in the `Handle` gets a position and no rotation, or the piece lies on its side |
+| Layered clothing | `WrapLayer.AutoSkin` to `EnabledPreserve` or `EnabledOverride`, `Massless` false. Studio stretches it over the body only after some seconds; until then it hides inside |
+| Body | Hair goes along in the same upload when the accessory is named exactly `HairAccessory`. Arm and hand cages must not cut through themselves (limit 20 %). Faces wound inwards are holes in Studio: render proofs with back faces hidden |
+| Emote | The `CurveAnimation` needs exactly one `AnimationRigData`. No script method fills it: clone the one from a Roblox R15 animation (`AnimationClipProvider:GetAnimationClipAsync("rbxassetid://507771019")`). First save the animation, then an `Animation` object with its id as Avatar Item, Emote. It cannot be changed afterwards |
+| Face makeup | Try the plain default head, not only Roblox's realistic one: its cage slopes at the mouth and bends straight lines. Just below the eyes it is almost level |
+| Background | 2560 x 1440 without alpha, uploaded on the website. The middle is hidden by the avatar |
+
+- The upload window has "Data sharing" switched on every time. Off means that Roblox does not train AI with the piece.
+- The upload window may refuse a description in another language than English. Nothing is charged then.
+- Dances: steps of a folk dance may be free, the arrangement of a known choreographer may not be. Make your own order.
