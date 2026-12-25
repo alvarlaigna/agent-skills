@@ -39,6 +39,8 @@ Links are relative to `https://create.roblox.com/docs/`; `DF/n` is `https://devf
 - Contracts first: one page names modules, builders, functions, attributes and messages between them.
 - One module, one builder, one git worktree, one place file. Merge behind switches that are off.
 - A Studio window takes about 2.5 GB. Start them 30 seconds apart, or new windows stop at the login.
+- Studio stops drawing when the screen of the computer goes to sleep: pictures stay white and windows show old content.
+  Keep the screen awake for runs without a person.
 - Tests with several clients take turns by a lock file.
 - Two builders each finish a part that is right, and the fault lies between them. The lead plays the joined
   build by hand before the big test.
