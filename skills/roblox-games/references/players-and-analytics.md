@@ -29,6 +29,9 @@ Links are relative to `https://create.roblox.com/docs/`; `DF/n` is `https://devf
   been there from the start. Log only for those who were.
 - Limits: 120 events a minute plus 20 for each player, 100 event names, 10 funnels, three custom fields.
   No names and no personal data in fields.
+- No comma, double quote or apostrophe in a custom field: Roblox throws the whole event away. Only the Error
+  Report says so, nothing in the game does. Look there on the first day.
+- Funnels are there after a few hours, the other charts a day later.
 
 ## The review after a week
 
