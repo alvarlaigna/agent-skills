@@ -53,8 +53,10 @@ skills.
 | Skill | What it does |
 |-------|--------------|
 | [`alvar-design-system`](skills/alvar-design-system/) | Build frontends in the Alvar Design System: a warm, editorial, token-driven React UI on Tailwind v4. |
+| [`blender`](skills/blender/) | Build, check, render, and export 3D assets with Blender 5 through Python scripts or a Blender MCP server, for games, web, and stills. |
 | [`ebitengine`](skills/ebitengine/) | Build, test, and ship Go games and tools with Ebitengine/Ebiten. |
 | [`estonian-grammar`](skills/estonian-grammar/) | Write, proofread, and rewrite natural Estonian, with case-form and register guidance. |
+| [`godot`](skills/godot/) | Build, test, and ship Godot 4 games in GDScript, with headless checks and tests that catch errors Godot does not report. |
 | [`raylib`](skills/raylib/) | Build 2D and 3D games with raylib in C, C++, or Go. |
 | [`roblox-games`](skills/roblox-games/) | Plan, build, test, publish, and grow Roblox games in Luau with server authority, Studio MCP, and what Roblox requires. |
 | [`unity`](skills/unity/) | Build, test, and ship Unity 6 games in C# with URP, the Input System, Assembly Definitions, and headless test and build runs. |
