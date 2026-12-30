@@ -152,3 +152,14 @@ stuck behind it.
 - With streaming a device holds only what is near. Count parts within the streaming radius, not in the map.
 - Parts of plain colour cost little and agents can write and change them. Meshes need an upload each.
 - `Highlight`: 255 at most, disabled ones count too.
+
+## Voice chat
+
+- `voiceChatEnabled` of the experience switches it on (Studio, Experience Settings, Communication, or Open Cloud `universes/{id}`). Only
+  players with a checked age of 13 or more in some countries can speak. At most 100 players in a server.
+- **Without a Roblox character the default voice chat is silent**: its emitter hangs on `Player.Character`. Then set
+  `VoiceChatService.UseAudioApi` to Enabled and `EnableDefaultVoice` to off in the place. The server makes an `AudioDeviceInput` with `Player`
+  for each player, and each client wires it to an `AudioEmitter` where it draws that player, not for its own.
+- Give voices an `AudioInteractionGroup` and a listener of their own, or the sounds of the game are heard twice.
+- A streamer mode that promises "no chat" has to silence voices as well.
+- Studio has no second voice. Put an `AudioPlayer` in the place of the microphone and measure with an `AudioAnalyzer`, then let two people talk.

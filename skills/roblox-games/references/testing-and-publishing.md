@@ -74,8 +74,24 @@ repository.
 ## After publishing
 
 - Creator Hub, the experience, Places, the place, Version History shows the new number with a tick.
-- Join as a player, one round, leave, come back.
+- **Play it live, every time.** Creator Hub, Overview, "Play in browser" (`play.roblox.com/games/start?placeId=...`)
+  is a real client on a real server with the real profile of the owner. An agent can click, hold keys by
+  `KeyboardEvent` on the canvas and count frames with `requestAnimationFrame`. Start each new map, finish a round, leave it again,
+  open each window, come back. Look at the place where a player lands after each map: half an hour after 87 test files
+  and three clients had found nothing, this showed a camera inside a wall behind two of five maps. Do not buy anything there.
 - Monitoring, Error Report after an hour.
 - A restart from Server Management with a delay fires `game.ServerRestartScheduled`, in which a server can
   warn and save.
 - To go back, publish the kept older file. Check first that it can read the newer profiles.
+
+## What a picture from Studio does not show
+
+- `screen_capture` of the Studio MCP leaves out every `BillboardGui`: names, arrows, prompts. Photograph the real window before
+  you or a reviewer call them missing.
+- A Studio window behind others, or a computer nobody touches, runs at 10 frames a second. Measure in the browser or on a phone.
+- Visible parts with `CanQuery` off answer no overlap or ray query, so a query can not tell what stands before the camera. Take pictures.
+- `ContentProvider:PreloadAsync` with plain id strings asks for pictures. Mesh ids fail there: pass the `MeshPart` itself. A burst of
+  wrong requests makes right ones fail for a minute as well.
+- A fresh texture takes up to an hour until it is served. Until then a part is grey: keep its average colour as `Color` until
+  `GetAssetFetchStatus` says Success. An `rbxthumb` that did not come is not tried again: ask for the other size after 3 seconds.
+- A test written below the closing line of a test file is run and not counted. Look at the number of tests, not only at "passed".
