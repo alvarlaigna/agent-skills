@@ -153,5 +153,6 @@ for less movement and for text size are obeyed. These also keep the content rati
 | [testing-and-publishing.md](references/testing-and-publishing.md) | Test runs, Studio MCP, simulators, publishing by hand or API |
 | [players-and-analytics.md](references/players-and-analytics.md) | First minutes, events to log, the review after a week |
 | [reach-rules-earning.md](references/reach-rules-earning.md) | Home, thumbnails, ads, ratings, passes, avatar items |
+| [models.md](references/models.md) | Meshes and textures from Blender: upload, budget, faults |
 | [craft.md](references/craft.md) | Screens, gamepad, television, sound, camera, accessibility |
 | [dated-facts.md](references/dated-facts.md) | What is beta, what changes on which day. Check it first when it is older than a month |
