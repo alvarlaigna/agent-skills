@@ -33,6 +33,7 @@ the forum's `robots.txt` forbids machines its search, so use a normal web search
 | Signed distance fields for terrain | Early access | DF/5012799 |
 | Headless Studio MCP | Early access. No tests with several clients | DF/5038555 |
 | Game Server API | Beta | DF/5035788 |
+| Web Play | Public beta. Chrome only. No voice, video ads, friends chat, haptics, avatar switching, remote MicroProfiler | DF/5011667 |
 
 ## New and live
 

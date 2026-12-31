@@ -74,11 +74,14 @@ repository.
 ## After publishing
 
 - Creator Hub, the experience, Places, the place, Version History shows the new number with a tick.
-- **Play it live, every time.** Creator Hub, Overview, "Play in browser" (`play.roblox.com/games/start?placeId=...`)
-  is a real client on a real server with the real profile of the owner. An agent can click, hold keys by
-  `KeyboardEvent` on the canvas and count frames with `requestAnimationFrame`. Start each new map, finish a round, leave it again,
-  open each window, come back. Look at the place where a player lands after each map: half an hour after 87 test files
-  and three clients had found nothing, this showed a camera inside a wall behind two of five maps. Do not buy anything there.
+- **Play it live, every time.** Join in the Roblox app or on a phone: a real client on a real server with
+  the real profile of the owner, including voice, preroll adverts, video and frame rate. Web Play (public
+  beta, Chrome only, Creator Hub "Play in browser", `play.roblox.com/games/start?placeId=...`) is an extra
+  pass for camera and maps on that same server. An agent can click, hold keys by `KeyboardEvent` on the
+  canvas, start each new map, finish a round, leave it again, open each window, come back. It has no voice,
+  no video ads, no friends chat, no haptics. Look at the place where a player lands after each map: half an
+  hour after 87 test files and three clients had found nothing, this showed a camera inside a wall behind two
+  of five maps. Do not buy anything there.
 - Monitoring, Error Report after an hour.
 - A restart from Server Management with a delay fires `game.ServerRestartScheduled`, in which a server can
   warn and save.
@@ -88,7 +91,8 @@ repository.
 
 - `screen_capture` of the Studio MCP leaves out every `BillboardGui`: names, arrows, prompts. Photograph the real window before
   you or a reviewer call them missing.
-- A Studio window behind others, or a computer nobody touches, runs at 10 frames a second. Measure in the browser or on a phone.
+- A Studio window behind others, or a computer nobody touches, runs at 10 frames a second. Measure in the
+  Roblox app or on a phone. Web Play's frame rate is the browser, not a phone.
 - Visible parts with `CanQuery` off answer no overlap or ray query, so a query can not tell what stands before the camera. Take pictures.
 - `ContentProvider:PreloadAsync` with plain id strings asks for pictures. Mesh ids fail there: pass the `MeshPart` itself. A burst of
   wrong requests makes right ones fail for a minute as well.
