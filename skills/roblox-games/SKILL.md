@@ -96,7 +96,7 @@ name, 50 for a text. Beyond that they do not arrive, and nothing tells you.
 |---|---|
 | Types and unit tests outside Studio | Rules, layouts on many screen sizes, content that cannot be finished |
 | One client with 150 ms delay (75 ms each way), then with jitter and loss | Wrong predictions. Without delay the worst faults do not show |
-| One start with "Show Preroll Ad" on in the Player Emulator, then off again | Rounds and hints that begin too early |
+| One start with "Show Preroll Ad" on in the Player Emulator, then off again | Rounds and hints that begin too early. Web Play has no video ads |
 | Four, then eight clients with bots that use the same input as a player | Collisions, errors on the server **and on every client** |
 | A new profile, an old profile, joining late, leaving in the middle | What only the second visit shows |
 | Phone, tablet, television with a gamepad, graphics level 1 | Reach, size, draw distance |
@@ -112,7 +112,7 @@ Say in the report what was not tried. Details, jerk hunting and tools:
 3. In Studio choose **Update existing experience** and then **Overwrite** on the right place. "Create" and
    "Add as a new place" make something else. By API: `PATCH assets/v1/assets/{placeId}` with
    `published: true`, except for places with unions, `SurfaceAppearance` or editable meshes that changed.
-4. Check Version History, then join as a player, play one round, leave and come back to see the save.
+4. Check Version History, then join in the Roblox app or on a phone, play one round, leave and come back to see the save.
 5. Running servers keep the old version. Restart them only when it matters, with a delay, or the servers get no
    warning.
 

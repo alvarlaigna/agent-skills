@@ -162,4 +162,5 @@ stuck behind it.
   for each player, and each client wires it to an `AudioEmitter` where it draws that player, not for its own.
 - Give voices an `AudioInteractionGroup` and a listener of their own, or the sounds of the game are heard twice.
 - A streamer mode that promises "no chat" has to silence voices as well.
-- Studio has no second voice. Put an `AudioPlayer` in the place of the microphone and measure with an `AudioAnalyzer`, then let two people talk.
+- Studio has no second voice. Put an `AudioPlayer` in the place of the microphone and measure with an
+  `AudioAnalyzer`, then let two people talk in the Roblox app. Web Play has no voice.
