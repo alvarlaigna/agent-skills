@@ -7,10 +7,12 @@ day with several agents, one table each.
 
 1. The rules stay in plain blocks: collision, rays, triggers. They are invisible, and the meshes lie over them with `CanCollide`,
    `CanQuery` and `CanTouch` off. So a new look can not change how the game plays, and the lap times prove it.
-2. A script per place for headless Blender: `blender -b --factory-startup --python-exit-code 1 -P place.py -- look|build`. "look" renders
-   the view of the game camera in half a minute, "build" exports. Look twenty times before the first upload.
+2. A script per place, run by the `blender` skill: `python scripts/bl.py run place.py -- look|build`.
+   "look" renders the game camera in half a minute, "build" exports GLB with `export_asset.py --target roblox`.
+   Look twenty times before the first upload.
 3. Export GLB. Upload as `Model` with `POST /assets/v1/assets`, poll the operation, then `AssetService:LoadAssetAsync(id)` in Studio
    and read `MeshId`, `TextureID`, size and position of each `MeshPart` into a table in the source. The build puts them there.
+   `MeshId` is not scriptable (`write: NotAccessibleSecurity`); use `CreateMeshPartAsync` / `ApplyMesh` or write the place file.
 4. Plain pictures (posters, maps, screens) go up as `Image`.
 
 ## Numbers that held

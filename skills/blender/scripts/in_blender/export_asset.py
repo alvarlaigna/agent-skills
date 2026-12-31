@@ -3,8 +3,8 @@
     python bl.py run in_blender/export_asset.py --blend crate.blend -- --target godot
         --out export/crate.glb [--collection NAME] [--animations]
 
-Targets: godot and web write .glb; unity and unreal write .fbx. The .blend on
-disk is never saved, so modifiers stay editable.
+Targets: godot, web and roblox write .glb; unity and unreal write .fbx. The .blend
+on disk is never saved, so modifiers stay editable.
 """
 
 import argparse
@@ -13,7 +13,7 @@ from pathlib import Path
 
 import bpy
 
-EXTENSION = {"godot": ".glb", "web": ".glb", "unity": ".fbx", "unreal": ".fbx"}
+EXTENSION = {"godot": ".glb", "web": ".glb", "roblox": ".glb", "unity": ".fbx", "unreal": ".fbx"}
 
 
 def script_args():

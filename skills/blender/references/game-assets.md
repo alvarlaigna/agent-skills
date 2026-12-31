@@ -26,7 +26,7 @@
 
 | Target | Format | Settings that matter |
 |---|---|---|
-| `godot`, `web` | `.glb` | `export_apply=True`, `export_yup=True` (default) |
+| `godot`, `web`, `roblox` | `.glb` | `export_apply=True`, `export_yup=True` (default) |
 | `unity`, static | `.fbx` | `apply_scale_options="FBX_SCALE_ALL"`, `bake_space_transform=True` |
 | `unity`, rigged or animated | `.fbx` | The same without `bake_space_transform` |
 | `unreal` | `.fbx` | Default axes and scale |
@@ -105,8 +105,9 @@ detailed hull.
 - **Unity:** Blender's front (-Y) arrives as +Z with the settings above. Check the first asset.
 - **Unreal:** check scale and forward axis on the first import, then keep the settings in an import
   script. Nanite does not need hand-made LODs.
-- **Roblox:** Studio imports `.fbx`, `.gltf`, `.glb` and `.obj`. Mesh and texture limits change:
-  read the current ones, and check the scale in studs on the first asset.
+- **Roblox:** Studio imports `.fbx`, `.gltf`, `.glb` and `.obj`. One mesh is 20,000 triangles at most.
+  Upload, `MeshId` and the engine path are in the `roblox-games` skill (`models.md`). Check the scale
+  in studs on the first asset.
 - **Web:** compress. `export_draco_mesh_compression_enable` or meshopt for geometry, WebP or KTX2
   for textures. The loader must have the matching decoder.
 
