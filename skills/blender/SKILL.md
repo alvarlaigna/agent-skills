@@ -86,8 +86,8 @@ Run these; there is no need to read them first. Each prints `--help`.
   flipped and zero-area faces, loose geometry, missing image files. Changes nothing.
 - `scripts/in_blender/render_views.py`: front, side, back and three-quarter views. Needs no GPU or
   display.
-- `scripts/in_blender/export_asset.py`: exports for `godot`, `web`, `unity` or `unreal`, and stops
-  when shape keys would be lost.
+- `scripts/in_blender/export_asset.py`: exports for `godot`, `web`, `roblox`, `unity` or `unreal`,
+  and stops when shape keys would be lost.
 
 ## Gotchas
 

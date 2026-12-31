@@ -1,6 +1,6 @@
 ---
 name: roblox-games
-description: Plans, builds, tests, publishes, and grows Roblox games with a coding agent, in Luau and Roblox Studio or from files on disk. Use when writing Luau that touches the engine, setting up server authority and client prediction, fixing a character or vehicle that jerks or desyncs, starting rounds and tutorials, saving profiles and leaderboards in data stores, testing with several clients and network delay, driving Studio through its MCP server, publishing a .rbxl or .rbxlx place, opening a game to players under 16, reading Creator Hub analytics, getting recommended on Home, running ads, or selling avatar items on the Marketplace.
+description: Plans, builds, tests, publishes, and grows Roblox games with a coding agent, in Luau and Roblox Studio or from files on disk. Use when writing Luau that touches the engine, setting up server authority and client prediction, fixing a character or vehicle that jerks or desyncs, starting rounds and tutorials, saving profiles and leaderboards in data stores, testing with several clients and network delay, driving Studio through its MCP server, publishing a .rbxl or .rbxlx place, opening a game to players under 16, reading Creator Hub analytics, getting recommended on Home, running ads, selling avatar items on the Marketplace, importing a Blender mesh, or voice chat.
 compatibility: Agent Skills format. Facts checked on 2026-12-25 against create.roblox.com/docs and the DevForum, engine version 0.751. Roblox changes weekly, so check the state of a feature before building on it.
 ---
 
